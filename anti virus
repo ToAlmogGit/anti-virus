@@ -1,0 +1,13 @@
+import requests
+
+url = "https://www.virustotal.com/api/v3/files"
+
+headers = {
+    "accept": "application/json",
+    "x-apikey": "c63c338905467010ff65b847debe72e2152144d340296587d09efe95f46df0c0",
+    "content-type": "multipart/form-data"
+}
+
+response = requests.post(url, headers=headers)
+
+print(response.text)
